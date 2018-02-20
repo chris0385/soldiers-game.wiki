@@ -24,14 +24,20 @@ Einheiten:
 * ?? Jeep
 * Erstmal nicht Erroberbar.
 
-Schuzgenauigkeit:
+Schussgenauigkeit:
  * Wenn Zielen auf Position, dann Treffer "pixelgenau" (Vorteil wenn Find stehen bleibt/dort geht)
  * Wenn Zielen auf Einheit, dann Treffer mit zufälliger genauigkeit (Nachteil wenn Find stehen bleibt weil Positionsschuß Treffsicher, einfacher bei sich bewegende Ziele)
+ * Treffsicherheit abhängikeit der Distanz. Eventuell abhängikeit zur Anzahl der vorherigen Treffer (Skill).
+ :question: Was wenn jemand im Weg steht?
+
+Schaden
+ * :question: Verschiedene Schadenmodelle? z.B. Granaten gut gegen Panzer, Maschinengewehr aber schwach
 
 Wie groß ist die Einheit?
 * Keine Collision
-* Munition ist instant. Treffsicherheit abhängikeit der Distanz. Eventuell abhängikeit zur Treffsicherheit.
+* Munition ist instant (nicht aber Granaten). 
 
+ 
 
 Spielende fürs Spieler:
 * Keine Einheiten und keine (Produzierenden) Gebäude.
