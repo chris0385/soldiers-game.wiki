@@ -15,9 +15,19 @@ Fabriken:
 
 Erroberung:
 * Es gibt Gruppen an {Flagge, Gebäude*} die zusammen eingenommen werden.
+* Flagge einnehmen, drauf laufen, erroberung ist instant.
+* Flagge wird eingenommen wenn überschneidung zwischen Flagge und Einheit.
 
 Einheiten:
-* Roboter: Maschinengewehr, Granate, (Bazooka, Sniper)
+* Roboter: Maschinengewehr, Granate, (??Bazooka, Sniper, Flammenwerfen)
 * Panzer: Klein, Groß
 * ?? Jeep
 * Erstmal nicht Erroberbar.
+
+Wie groß ist die Einheit?
+* Keine Collision
+* Munition ist instant. Treffsicherheit abhängikeit der Distanz. Eventuell abhängikeit zur Treffsicherheit.
+
+
+Spielende fürs Spieler:
+* Keine Einheiten und keine (Produzierenden) Gebäude.
