@@ -24,6 +24,10 @@ Einheiten:
 * ?? Jeep
 * Erstmal nicht Erroberbar.
 
+Schuzgenauigkeit:
+ * Wenn Zielen auf Position, dann Treffer "pixelgenau" (Vorteil wenn Find stehen bleibt/dort geht)
+ * Wenn Zielen auf Einheit, dann Treffer mit zufälliger genauigkeit (Nachteil wenn Find stehen bleibt weil Positionsschuß Treffsicher, einfacher bei sich bewegende Ziele)
+
 Wie groß ist die Einheit?
 * Keine Collision
 * Munition ist instant. Treffsicherheit abhängikeit der Distanz. Eventuell abhängikeit zur Treffsicherheit.
