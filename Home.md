@@ -11,7 +11,7 @@ Wegfindung:
 
 Fabriken:
 * Produziert sachen, gegner weiß nicht was. Nur Restzeit ist bekannt.
-  * Restzeit hängt von Anzahl der erroberten Flaggen ab?
+  * Restzeit hängt von Anzahl der erroberten Flaggen ab? :question:
 
 Erroberung:
 * Es gibt Gruppen an {Flagge, Gebäude*} die zusammen eingenommen werden.
