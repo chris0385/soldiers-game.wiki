@@ -11,7 +11,7 @@ Wegfindung:
 
 Fabriken:
 * Produziert sachen, gegner weiß nicht was. Nur Restzeit ist bekannt.
-  * Restzeit hängt von Anzahl der erroberten Flaggen ab? :question:
+  * Restzeit hängt von Anzahl der erroberten Flaggen ab? 
 
 Erroberung:
 * Es gibt Gruppen an {Flagge, Gebäude*} die zusammen eingenommen werden.
@@ -28,10 +28,13 @@ Schussgenauigkeit:
  * Wenn Zielen auf Position, dann Treffer "pixelgenau" (Vorteil wenn Find stehen bleibt/dort geht)
  * Wenn Zielen auf Einheit, dann Treffer mit zufälliger genauigkeit (Nachteil wenn Find stehen bleibt weil Positionsschuß Treffsicher, einfacher bei sich bewegende Ziele)
  * Treffsicherheit abhängikeit der Distanz. Eventuell abhängikeit zur Anzahl der vorherigen Treffer (Skill).
- :question: [ ] Was wenn jemand im Weg steht?
+ * [ ] :question: Was wenn jemand im Weg steht?
 
 Schaden
  * [ ] :question: Verschiedene Schadenmodelle? z.B. Granaten gut gegen Panzer, Maschinengewehr aber schwach
+
+Geschwindigkeit, Reichweite der Munition
+ * [ ] :question: Wenn zu schnell, kein Dodgen möglich. Auf einer "üblichen Schußweite" müssen mehrere "Game-Ticks" verstreichen.
 
 Wie groß ist die Einheit?
 * Keine Collision
