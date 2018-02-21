@@ -7,8 +7,9 @@ Welcome to the soldiers-game wiki!
 * Laufen beim schießen - werden sie langsamer?
 
 ### Wegfindung:
-* Gibt es nicht durchkreuzbare Terrain?
-* Wie sieht das default Pathfinder algorithmus aus?
+* Gibt es nicht durchkreuzbare Terrain? Ja
+* Wie sieht das default Pathfinder algorithmus aus? A-star, verdümmt (?). 
+   * Was tut der Pathfinder wenn Player mehrere Wegpunkte übergibt? Falls Spiel nicht Rundenbasiert, muss Pathfinder immer den Spieler unterstützen (weil Player nicht den aktuellen Stand hat)
 
 ### Fabriken:
 * Produziert Sachen, Gegner weiß nicht was. Nur Restzeit ist bekannt.
@@ -31,6 +32,9 @@ Welcome to the soldiers-game wiki!
  * Wenn Zielen auf Einheit, dann Treffer mit zufälliger Genauigkeit (Nachteil wenn Feind stehen bleibt weil Positionsschuss Treffsicher, einfacher bei sich bewegende Ziele)
  * Treffsicherheit abhängig zu der Distanz. Eventuell Abhängigkeit zur Anzahl der vorherigen Treffer (Skill).
  * [ ] :question: Was wenn jemand im Weg steht?
+ * Waffen haben ein Cooldown
+ * Eventuell doch ermöglichen dass die Kugel jemanden trifft der vor dem Ziel steht?
+ * Friendly fire?
 
 ### Schaden
  * [ ] :question: Verschiedene Schadenmodelle? z.B. Granaten gut gegen Panzer, Maschinengewehr aber schwach
@@ -39,8 +43,8 @@ Welcome to the soldiers-game wiki!
  * [ ] :question: Wenn zu schnell, kein Dodgen möglich. Auf einer "üblichen Schussweite" müssen mehrere "Game-Ticks" verstreichen.
 
 ### Wie groß ist die Einheit?
-* Keine Kollision
+* Keine Kollision zwischen Einheiten
 * Munition ist instant (nicht aber Granaten). 
 
 ### Spielende fürs Spieler:
-* Keine Einheiten und keine (Produzierenden) Gebäude.
+* Keine Einheiten und keine (Produzierenden) Gebäude mehr vorhanden.
