@@ -37,7 +37,7 @@ Welcome to the soldiers-game wiki!
  * Friendly fire?
 
 ### Schaden
- * [ ] :question: Verschiedene Schadenmodelle? z.B. Granaten gut gegen Panzer, Maschinengewehr aber schwach
+ * Verschiedene Schadenmodelle? z.B. Granaten gut gegen Panzer, Maschinengewehr aber schwach --> JA
 
 ### Geschwindigkeit, Reichweite der Munition
  * [ ] :question: Wenn zu schnell, kein Dodgen möglich. Auf einer "üblichen Schussweite" müssen mehrere "Game-Ticks" verstreichen.
