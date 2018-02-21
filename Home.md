@@ -1,15 +1,17 @@
-Welcome to the soldiers-game wiki!
+## Welcome to the soldiers-game wiki!
 
-* Zum Schießen auf Ziel zielen. Nach Tod hört auf zu schießen, wenn außerhalb Reichweite "pause".
+* Zum Schießen auf Ziel zielen. (Auto-Fire) Nach Tod des Ziels hört Auto-Fire auf zu schießen; wenn außerhalb der Reichweite wird nur "pausiert".
+
 ### Bewegung
-* Weg besteht aus mehreren Punkten
+* Weg-Kommando kann aus mehreren Wegpunkten bestehen
 * Abbrechbare Wege
-* Laufen beim schießen - werden sie langsamer?
+* Laufen beim Schießen - :question: werden sie langsamer?
 
 ### Wegfindung:
-* Gibt es nicht durchkreuzbare Terrain? Ja
-* Wie sieht das default Pathfinder algorithmus aus? A-star, verdümmt (?). 
-   * Was tut der Pathfinder wenn Player mehrere Wegpunkte übergibt? Falls Spiel nicht Rundenbasiert, muss Pathfinder immer den Spieler unterstützen (weil Player nicht den aktuellen Stand hat)
+* Es gibt blockiertes Terrain, z.B. Fabriken, Wände oder Wasser (nur für Panzer).
+* :question: Wie sieht der Default-Pathfinder-Algorithmus aus? A-star, verdummt (?). 
+   * :question: Was tut der Pathfinder wenn Player mehrere Wegpunkte übergibt? Falls Spiel nicht rundenbasiert, muss Pathfinder immer den Spieler unterstützen (weil Player nicht den aktuellen Stand hat)
+   * :question: Was tun wenn Ziel in blockiertem Terrain liegt?
 
 ### Fabriken:
 * Produziert Sachen, Gegner weiß nicht was. Nur Restzeit ist bekannt.
@@ -46,5 +48,5 @@ Welcome to the soldiers-game wiki!
 * Keine Kollision zwischen Einheiten
 * Munition ist instant (nicht aber Granaten). 
 
-### Spielende fürs Spieler:
-* Keine Einheiten und keine (Produzierenden) Gebäude mehr vorhanden.
+### Spiel-Ende für Spieler
+* Keine Einheiten und keine (produzierenden) Gebäude mehr vorhanden.
