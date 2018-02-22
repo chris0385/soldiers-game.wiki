@@ -40,6 +40,7 @@
 
 ### Schaden
  * Verschiedene Schadenmodelle? z.B. Granaten gut gegen Panzer, Maschinengewehr aber schwach --> JA
+ * Alle Spiele sehen den Health aller anderen Figuren/Fahrzeuge.
 
 ### Geschwindigkeit, Reichweite der Munition
  * [ ] :question: Wenn zu schnell, kein Dodgen möglich. Auf einer "üblichen Schussweite" müssen mehrere "Game-Ticks" verstreichen.
