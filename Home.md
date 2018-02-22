@@ -51,3 +51,6 @@
 
 ### Spiel-Ende für Spieler
 * Keine Einheiten und keine (produzierenden) Gebäude mehr vorhanden.
+
+### Physiksimulation
+* Die Simulation läuft in Tick-Längen von 100ms (=10 pro Sekunde), und wird in dieser Häufigkeit an alle Clients (Spieler + Observer) gesendet.
